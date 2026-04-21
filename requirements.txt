@@ -1,0 +1,7 @@
+playwright
+pandas
+gspread
+google-auth
+python-dotenv
+nest-asyncio
+jupyter

@@ -1,0 +1,11 @@
+.env
+service_account.json
+token.json
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.venv/
+venv/
