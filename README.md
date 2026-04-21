@@ -22,7 +22,7 @@ GOOGLE_SHEET_ID=your_google_sheet_id_here
 GOOGLE_SERVICE_ACCOUNT_FILE=service_account.json
 ```
 
-Потім відкрий `olx_playwright_to_gsheet.ipynb` у VSCode і натисни `Run All`.
+Потім відкрий `olx_playwright_to_gsheet_v3.ipynb` у VSCode і натисни `Run All`.
 
 ## Безпека
 
